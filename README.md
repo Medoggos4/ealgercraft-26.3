@@ -1,60 +1,56 @@
-# Eaglercraft 26.3（ブラウザ版Minecraft）
+# Eaglercraft 26.3 (Minecraft for Web Browsers)
 
-ブラウザだけで動く Eaglercraft **26.3** クライアントのミラーです。インストール不要で、静的ホスティングに配置してブラウザから遊べます。
+This is a mirror of the Eaglercraft **26.3** client, which runs entirely within a web browser. No installation is required; simply host the file on a static hosting service to play directly in your browser.
 
-- バージョン: `Eaglercraft 26.3 (zeus/master)`
-- ファイル: 単一HTML（約77.5 MB、ゲーム本体・アセット・サウンドを内包）
-- 対応ブラウザ: Chrome / Edge / Firefox（デスクトップ推奨）
-- マルチプレイ・シングルプレイ対応
+- Version: `Eaglercraft 26.3 (zeus/master)`
+- File: Single HTML file (approx. 77.5 MB; includes the game engine, assets, and sounds)
+- Supported Browsers: Chrome, Edge, Firefox (desktop recommended)
+- Supports both single-player and multi-player modes
 
-## 遊び方
+## How to Play
 
-1. `index.html` をGitHub Pagesなどの静的ホスティングへ配置して開く（初回は読み込みに時間がかかります）
-2. ユーザー名を決めて Done
-3. Singleplayer でワールド作成、または Multiplayer でサーバーに接続
+1. Upload `index.html` to a static hosting service (such as GitHub Pages) and open it in your browser (note: the initial load may take some time).
+2. Enter a username and click "Done."
+3. Create a world in "Singleplayer" or connect to a server via "Multiplayer."
 
-### 操作
+### Controls
 
-| キー | 動作 |
+| Key | Action |
 | --- | --- |
-| WASD | 移動 |
-| マウス | 視点 |
-| スペース | ジャンプ |
-| Shift | スニーク / ダッシュ |
-| 左クリック | ブロック破壊 |
-| 右クリック | ブロック設置 |
-| 1〜9 / ホイール | アイテム選択 |
-| E | インベントリ |
-| T | チャット |
-| Esc | ポーズメニュー |
+| WASD | Movement |
+| Mouse | Look/Aim |
+| Space | Jump |
+| Shift | Sneak / Sprint |
+| Left-click | Break block |
+| Right-click | Place block |
+| 1–9 / Scroll wheel | Select item |
+| E | Inventory |
+| T | Chat |
+| Esc | Pause menu |
 
-## Complementary Shadersの導入手順
+## Installing Complementary Shaders
 
-詳しい手順は [日本語導入ガイド](docs/complementary-setup-ja.md) を参照してください。公式ZIPのダウンロード、ゲーム内の `Shader Packs... → Import ZIP...` の操作、`not a zipfile` エラーの対処を説明しています。
+For detailed instructions, please refer to the [setup guide](docs/complementary-setup-ja.md). This guide covers downloading the official ZIP file, importing it via the in-game "Shader Packs... → Import ZIP..." menu, and troubleshooting the "not a zipfile" error. Official download: [ComplementaryUnbound_r5.10.zip](https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip)
+If you prefer a look that stays true to the original Minecraft aesthetic, please use [ComplementaryReimagined_r5.10.zip](https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip).
 
-公式ダウンロード: [ComplementaryUnbound_r5.10.zip](https://cdn.modrinth.com/data/R6NEzAwj/versions/QJiYQisE/ComplementaryUnbound_r5.10.zip)
-見た目をMinecraftらしくしたい場合は、[ComplementaryReimagined_r5.10.zip](https://cdn.modrinth.com/data/HVnmMxH1/versions/RKfUB9VC/ComplementaryReimagined_r5.10.zip)を使ってください。
+## Source
 
-## 入手元
-
-- 元ファイル: [TheScrunkliest82/eaglercraft-versions の `eagler26.3` リリース](https://github.com/TheScrunkliest82/eaglercraft-versions/releases/tag/eagler26.3)
+- Original file: The `eagler26.3` release from [TheScrunkliest82/eaglercraft-versions](https://github.com/TheScrunkliest82/eaglercraft-versions/releases/tag/eagler26.3)
 - SHA-256: `1bae685a6df0f339b7edd5f7da538c8c312601fe381325311ccc5269417f340f`
 
-本リポジトリは上記ファイルをそのまま収録した非公式ミラーです。改変は加えていません。
+This repository serves as an unofficial mirror containing the file exactly as it appears in the source; no modifications have been made.
 
-## 注意事項
+## Important Notes
 
-- Eaglercraft は Mojang / Microsoft 公認の製品ではなく、Minecraft のコードとアセットに由来する内容を含みます。Mojang は過去に Eaglercraft 関連リポジトリへ DMCA 削除要請を行っています。本リポジトリは権利を主張せず、個人的な利用・保存を目的としたミラーです。
-- 商用利用、再配布、販売は行わないでください。
-- 問題がある場合は Issues で連絡してください。権利者からの申し出には速やかに対応します。
+- Eaglercraft is not an official product endorsed by Mojang or Microsoft, and it contains content derived from Minecraft's code and assets. Mojang has previously issued DMCA takedown requests for repositories related to Eaglercraft. This repository makes no claims of ownership and is intended solely for personal use and archival purposes.
+- Please do not use this for commercial purposes, redistribute it, or sell it.
+- If any issues arise, please contact me via the "Issues" section. I will promptly address any requests from the rights holders. ## English
 
-## English
-
-A mirror of the Eaglercraft **26.3** (`zeus/master`) browser client, playable directly from GitHub Pages. Single self-contained HTML file (~77.5 MB). Not affiliated with Mojang or Microsoft; Minecraft-related assets remain the property of their owners. This repository claims no ownership and exists for personal archival use only.
+A mirror of the Eaglercraft **26.3** (`zeus/master`) browser client, playable directly from GitHub Pages. A single, self-contained HTML file (~77.5 MB). Not affiliated with Mojang or Microsoft; all Minecraft-related assets remain the property of their respective owners. This repository claims no ownership and exists solely for personal archival use.
 
 
-## GitHub Pagesについて
+## About GitHub Pages
 
-このリポジトリには実行用の `index.html` が含まれています。GitHub Pagesを使う場合は、リポジトリの Settings → Pages で `main` ブランチのルートを選択してください。なお、現時点ではGitHub Actionsによる自動デプロイは設定していません。
+This repository contains an `index.html` file for execution. To use GitHub Pages, go to the repository's **Settings** → **Pages** and select the root directory of the `main` branch. Please note that automatic deployment via GitHub Actions is not currently configured.
 
-> **Irisについて:** IrisはJava Edition用MODのため、EaglercraftのHTMLへそのまま追加することはできません。YouTubeのIris版と同じ見た目にするには、Java Edition + Fabric + Irisを使用してください。
+> **About Iris:** Since Iris is a mod designed for the Java Edition, it cannot be directly integrated into the Eaglercraft HTML client. To achieve the same look as seen in the Iris-enabled version on YouTube, please use the Java Edition with Fabric and Iris.
